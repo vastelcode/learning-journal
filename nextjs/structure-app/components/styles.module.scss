@@ -1,0 +1,6 @@
+.link {
+  transition: color  ease-in-out .3s;
+  &_active {
+    color: blue;
+  }
+}
